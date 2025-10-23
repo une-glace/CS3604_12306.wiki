@@ -20,7 +20,7 @@ frontend/src
 ├── styles/         # 全局样式
 ├── api/            # API 客户端和服务封装
 └── hooks/          # 自定义 Hooks
-
+```
 
 ## 2.3. Ant Design (UI) 使用规范
 
