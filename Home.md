@@ -5,7 +5,7 @@
 ## 核心设计与规范
 - [01. 架构与技术选型](01‐Architecture)  
 - [02. 编码规范](02‐Coding‐Standards)
-- [03. Git 工作流](03-Git-Workflow)
+- [03. Git 工作流](03‐Git‐Workflow)
 
 ## 需求与业务
 - [04. 功能需求列表](04-Functional-Requirements)
