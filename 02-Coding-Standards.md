@@ -9,6 +9,7 @@
 
 ## 2.2. 前端目录结构 (基于 React)
 
+```text
 frontend/src
 ├── components/     # 可复用 UI 组件
 │   ├── common/     # 全局通用组件 (Header, Footer, Layout)
