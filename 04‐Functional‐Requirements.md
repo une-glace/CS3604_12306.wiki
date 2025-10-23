@@ -1,1 +1,0 @@
-用户故事、类似 12306 的核心功能清单（查询、订票、支付、退票）。	Technical Writer, QA Engineer
