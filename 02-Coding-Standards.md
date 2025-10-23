@@ -9,7 +9,16 @@
 
 ## 2.2. 前端目录结构 (基于 React)
 
-frontend/src/ ├── components/ # 可复用 UI 组件 │ ├── common/ # 全局通用组件 (Header, Footer, Layout) │ ├── tickets/ # 车票相关组件 (TicketCard, SeatPicker) │ └── forms/ # 表单相关组件 ├── pages/ # 页面级组件/路由 ├── store/ # Redux 状态管理文件 ├── styles/ # 全局样式 ├── api/ # API 客户端和服务封装 └── hooks/ # 自定义 Hooks
+frontend/src
+├── components/     # 可复用 UI 组件
+│   ├── common/     # 全局通用组件 (Header, Footer, Layout)
+│   ├── tickets/    # 车票相关组件 (TicketCard, SeatPicker)
+│   └── forms/      # 表单相关组件
+├── pages/          # 页面级组件/路由
+├── store/          # Redux 状态管理文件
+├── styles/         # 全局样式
+├── api/            # API 客户端和服务封装
+└── hooks/          # 自定义 Hooks
 
 
 ## 2.3. Ant Design (UI) 使用规范
