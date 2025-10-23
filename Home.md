@@ -9,7 +9,7 @@
 
 ## 需求与业务
 - [04. 功能需求列表](04‐Functional‐Requirements)
-- [05. API 契约设计](05-API-Contract)
+- [05. API 契约设计](05‐API‐Contract)
 
 ---
 ## AI 协作配置
