@@ -3,7 +3,7 @@
 欢迎来到 12306 复刻项目文档中心。
 
 ## 核心设计与规范
-- [01. 架构与技术选型]([01‐Architecture](https://github.com/une-glace/CS3604_12306/wiki/01%E2%80%90Architecture))  
+- [01. 架构与技术选型](01‐Architecture)  
 - [02. 编码规范](02-Coding-Standards)
 - [03. Git 工作流](03-Git-Workflow)
 
