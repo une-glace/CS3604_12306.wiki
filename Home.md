@@ -8,7 +8,7 @@
 - [03. Git 工作流](03‐Git‐Workflow)
 
 ## 需求与业务
-- [04. 功能需求列表](04-Functional-Requirements)
+- [04. 功能需求列表](04‐Functional‐Requirements)
 - [05. API 契约设计](05-API-Contract)
 
 ---
